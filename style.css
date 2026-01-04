@@ -1,0 +1,122 @@
+body {
+  margin: 0;
+  background: linear-gradient(120deg, #1d2671, #c33764);
+  font-family: "Segoe UI";
+}
+
+.container {
+  width: 550px;
+  background: white;
+  padding: 30px;
+  margin: 50px auto;
+  border-radius: 12px;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.4);
+  animation: fadeIn 1s ease;
+}
+
+h2 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: #c33764;
+  letter-spacing: 1px;
+  position: relative;
+  margin-bottom: 25px;
+  animation: titleFade 1.2s ease forwards;
+}
+
+/* Glow line under title */
+h2::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background: linear-gradient(90deg, #1d2671, #c33764);
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 10px;
+  animation: lineSlide 1.5s infinite alternate;
+}
+
+/* Title entrance animation */
+@keyframes titleFade {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Underline moving animation */
+@keyframes lineSlide {
+  from {
+    width: 50px;
+  }
+  to {
+    width: 120px;
+  }
+}
+
+.input-group {
+  position: relative;
+  margin: 22px 0;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.input-group label {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  color: #777;
+  font-size: 13px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+.input-group input:focus + label,
+.input-group input:valid + label,
+.input-group select:focus + label,
+.input-group select:valid + label {
+  top: -8px;
+  background: white;
+  padding: 0 5px;
+  color: #c33764;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #c33764;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d2671;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

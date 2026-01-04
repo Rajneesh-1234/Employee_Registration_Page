@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Employee Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Employee Registration Form</h2>
+
+    <form id="registrationForm">
+
+        <div class="input-group">
+            <input type="text" id="firstName" required>
+            <label>First Name</label>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="lastName" required>
+            <label>Last Name</label>
+        </div>
+
+        <div class="input-group">
+            <input type="email" id="email" required>
+            <label>Email</label>
+        </div>
+
+        <div class="input-group">
+            <input type="password" id="password" required>
+            <label>Password</label>
+        </div>
+
+        <div class="input-group">
+            <input type="password" id="confirmPassword" required>
+            <label>Confirm Password</label>
+        </div>
+
+        <div class="input-group">
+            <input type="tel" id="mobile" pattern="[0-9]{10}" required>
+            <label>Mobile Number</label>
+        </div>
+
+        <div class="input-group">
+            <input type="date" id="dob" required>
+            <label>Date of Birth</label>
+        </div>
+
+        <div class="input-group">
+            <select id="gender" required>
+                <option value=""></option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+            <label>Gender</label>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="address" required>
+            <label>Address</label>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="city" required>
+            <label>City</label>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="state" required>
+            <label>State</label>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="pincode" pattern="[0-9]{6}" required>
+            <label>Pincode</label>
+        </div>
+
+        <div class="input-group">
+            <select id="department" required>
+                <option value=""></option>
+                <option>HR</option>
+                <option>Development</option>
+                <option>Testing</option>
+                <option>Support</option>
+            </select>
+            <label>Department</label>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="qualification" required>
+            <label>Qualification</label>
+        </div>
+
+        <div class="input-group">
+            <input type="number" id="experience" min="0" required>
+            <label>Experience (Years)</label>
+        </div>
+
+        <div class="input-group">
+            <button type="submit" id="registerBtn">Register</button>
+        </div>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
